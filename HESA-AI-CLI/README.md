@@ -1,0 +1,17 @@
+# HESA-AI-CLI v1.5
+
+**Portable AI Terminal Assistant** — Vibe-coding with themes, animations, precise AI responses.
+
+## Features
+- **Themes**: Hacker, Matrix, Pro, Student, Sunset.
+- **AI**: Gemini 2.0 Flash (online-only, precise <200 words).
+- **Commands**: `/theme`, `/clear`, `/history`, `/help`, `/quit`.
+- **Portable**: Double-click `HESA-AI-CLI.exe` + `.env` (add GEMINI_API_KEY).
+
+## Setup
+1. Clone repo.
+2. Add and edit `.env`: `GEMINI_API_KEY=your_key` (from aistudio.google.com).
+3. Build: `pyinstaller --onefile --console --name "HESA-AI-CLI" cli/chat.py`.
+4. Run: `.\dist\HESA-AI-CLI.exe`.
+
+Developed by Sampath Varma Datla. 🚀
